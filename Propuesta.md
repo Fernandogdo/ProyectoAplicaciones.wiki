@@ -12,8 +12,7 @@ En la actualidad el proceso para reservar una cancha sintética en la ciudad de 
 ## Específicos
 * E1: Mejorar el proceso de reservas de canchas sintéticas
 * E2: Ahorrar tiempo al momento de hacer una reserva de una cancha sintética
-* E3:
-* E4: Desarrollar una solución de software que cubra las necesidades de la gestión de reservas de cancha.
+* E3: Desarrollar una solución de software que cubra las necesidades de la gestión de reservas de cancha.
 
 
 
