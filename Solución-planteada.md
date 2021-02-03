@@ -1,4 +1,5 @@
-# Diagrama de Casos de Uso
+# Arquitectura
+## Diagrama de Casos de Uso
 A continuación se presenta el diagrama de casos de uso del proyecto : Sistema de gestión de reservas para canchas sintéticas en la ciudad de Loja
 
 ***
@@ -7,5 +8,4 @@ A continuación se presenta el diagrama de casos de uso del proyecto : Sistema d
 
 ***
 
-# Arquitectura
 ## Diagrama de clases
