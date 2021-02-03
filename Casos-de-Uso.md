@@ -4,3 +4,8 @@ A continuación se presenta el diagrama de casos de uso del proyecto : Sistema d
 ***
 
 ![](https://github.com/Fernandogdo/ProyectoAplicaciones/blob/main/Casos%20de%20uso.png)
+
+***
+
+# Arquitectura
+## Diagrama de clases
