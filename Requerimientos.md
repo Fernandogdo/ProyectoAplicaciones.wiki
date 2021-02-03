@@ -13,9 +13,7 @@
 | RF008 | El sistema deberá permitir registrar una cuenta al cliente(nombres, celular, correo y contraseña). | Gestión de usuarios |
 | RF009 | El sistema deberá permitir al administrador registrar los encargados de sus instalaciones (nombres, celular, correo, contraseña) para acceder a la gestión de las canchas sintéticas. | Gestión deusuarios |
 
-
 ***
-
 
 ## Requerimientos no funcionales
 
